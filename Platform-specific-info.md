@@ -24,11 +24,11 @@ Saved games, options etc. are stored in the `AppData` dir ([more info](https://g
 
 If Windows pops up a "Windows protected your system" dialog like this:
 
-![Windows smartscreen dialog](images/win-cant-open.png)
+<img width="400" alt="win-cant-open" src="https://github.com/Merlinn/RigelEngine/assets/7547978/47cfa081-0ddd-40a7-8f7a-49f74e8ccbc3">
 
 You can still run the game by clicking on "more info" and then on "Run anyway".
 
-![Windows smartscreen more info](images/win-open-anyway.png)
+<img width="400" alt="win-open-anyway" src="https://github.com/Merlinn/RigelEngine/assets/7547978/0b7aef5a-1524-41f0-ae7c-d98df4e6ceb4">
 
 The reason Windows pops up this dialog is because RigelEngine is not code signed. Unfortunately, a code signing certificate costs a non-trivial amount of money (yearly). RigelEngine will always be a free open source project, so it doesn't make financial sense for me to buy a certificate.
 
